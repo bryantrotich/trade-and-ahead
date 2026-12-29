@@ -16,7 +16,7 @@ Python, pandas, NumPy, Matplotlib, seaborn, scikit-learn, SciPy, Yellowbrick
 
 ## Viewing the notebook
 
-`trade-and-ahead-notebook.html` is an HTML export of a Jupyter notebook, including code and outputs. GitHub shows HTML files as source, so download it and open it in a browser.
+[`trade-and-ahead-notebook.pdf`](trade-and-ahead-notebook.pdf) is a PDF of the Jupyter notebook, including code and outputs. It opens directly on GitHub.
 
 The dataset (`stock_data.csv`) is not included in this repository.
 
